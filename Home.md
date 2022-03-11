@@ -1,9 +1,12 @@
 Welcome to the lab-kit wiki!
 
+
 ## Project Idea 
 
 * A website that contains multiple scientific procedures. 
 * Scientists can search up terms, and find corresponding lab procedures and safety guidelines. 
+
+**Sponsor:** Adi's dad and his company. 
 
 ![image](https://user-images.githubusercontent.com/71796291/157908101-469a7de2-2ccb-4359-b2aa-f135d7d0f665.png)
 

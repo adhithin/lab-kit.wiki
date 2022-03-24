@@ -1,5 +1,9 @@
-# Timelines
+# License 
 
+https://github.com/adhithin/lab-kit/blob/add-license-1/LICENSE
+
+
+# Timelines
 
 <img width="873" alt="Screen Shot 2022-03-22 at 10 45 24 AM" src="https://user-images.githubusercontent.com/71796291/159543118-3b99606a-8f88-48bc-bc48-b03168a1bfdf.png">
 

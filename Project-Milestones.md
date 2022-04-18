@@ -24,6 +24,7 @@
 
 - [ ] Google Search Function implemented
 - [ ] Include the search bar on each page
+- [ ] Study Week 1 [Ticket](https://github.com/adhithin/lab-kit/issues/15)
 
 ## May 13th: 
 

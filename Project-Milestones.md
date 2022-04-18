@@ -4,7 +4,6 @@
 
 ### First Week 
 
-
 - [ ] First Week 4/18 - 4/22 [Team Ticket](https://github.com/adhithin/lab-kit/issues/14)
 - [ ] First Week 4/18 - 4/22 [Indi Ticket](https://github.com/adhithin/adi-personal/issues/6) 
 
@@ -17,8 +16,7 @@
 ## May 13th: 
 
 ### First Week 
-
-- [ ] Add in a Biological API  
+ 
 - [ ] First Week 5/2 - 5/6 [Team Ticket](https://github.com/adhithin/lab-kit/issues/14)
 - [ ] First Week 5/2 - 5/6 [Indi Ticket](https://github.com/adhithin/adi-personal/issues/6) 
 

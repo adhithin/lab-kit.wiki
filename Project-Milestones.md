@@ -2,9 +2,13 @@
 
 ## April 29th: 
 
+### First Week 
+
 - [ ] Create databases for chemicals 
 - [ ] First Week 4/18 - 4/22 [Team Ticket](https://github.com/adhithin/lab-kit/issues/14)
 - [ ] First Week 4/18 - 4/22 [Indi Ticket](https://github.com/adhithin/adi-personal/issues/6) 
+
+### Second Week 
 
 - [ ] Create databases for scientist comments/chat 
 - [ ] Second Week 4/18 - 4/22 [Team Ticket](https://github.com/adhithin/lab-kit/issues/16) 

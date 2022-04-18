@@ -14,6 +14,9 @@
 
 # Flora 
 
+## Key Points:
+- [ ] Create and record information on table for individual ticket
+
 ## April 29th: 
 
 - [ ] Google Search Function implemented

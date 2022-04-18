@@ -16,8 +16,17 @@
 
 ## May 13th: 
 
-- [ ] Add in a biological API 
+### First Week 
 
+- [ ] Add in a Biological API  
+- [ ] First Week 5/2 - 5/6 [Team Ticket](https://github.com/adhithin/lab-kit/issues/14)
+- [ ] First Week 5/2 - 5/6 [Indi Ticket](https://github.com/adhithin/adi-personal/issues/6) 
+
+### Second Week 
+
+- [ ] Add in a Biological API  
+- [ ] Second Week 5/9 - 5/13 [Team Ticket](https://github.com/adhithin/lab-kit/issues/14)
+- [ ] Second Week 5/9 - 5/13 [Indi Ticket](https://github.com/adhithin/adi-personal/issues/6) 
 
 # Flora 
 

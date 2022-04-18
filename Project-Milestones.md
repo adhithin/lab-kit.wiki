@@ -3,10 +3,14 @@
 ## April 29th: 
 
 - [ ] Create databases for chemicals 
+- [ ] First Week 4/18 - 4/22 [Team Ticket](https://github.com/adhithin/lab-kit/issues/14)
+- [ ] First Week 4/18 - 4/22 [Indi Ticket](https://github.com/adhithin/adi-personal/issues/6) 
+
 
 ## May 13th: 
 
 - [ ] Add in a biological API 
+
 
 # Flora 
 
